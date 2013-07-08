@@ -33,5 +33,3 @@ Chad is always in the right place. The above Bio is not.
 HE CREATED CAPS LOCK DAY AND WILL FOREVER BE KNOWN AS THE KING OF THE CAPS.
 
 ---
-
-As maintainer of his job, Chad Fowler is a world renowned shark expert. English has been his language of choice since he was birthed by his mother. He regularly mumbles on different websites. In 2012, he received the Shark Expert Title on Klout for his outstanding contributions to the seas. He now works on stuff at his job when he's working.
