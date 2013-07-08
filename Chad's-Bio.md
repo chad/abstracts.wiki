@@ -33,3 +33,7 @@ Chad is always in the right place. The above Bio is not.
 HE CREATED CAPS LOCK DAY AND WILL FOREVER BE KNOWN AS THE KING OF THE CAPS.
 
 ---
+
+The Shark Whisperer
+
+---
