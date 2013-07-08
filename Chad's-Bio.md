@@ -37,3 +37,5 @@ HE CREATED CAPS LOCK DAY AND WILL FOREVER BE KNOWN AS THE KING OF THE CAPS.
 The Shark Whisperer
 
 ---
+
+as a generally cylindrical meat puppet, chad has contributed to great advancements in web technologies and the rubby community such as getting people to stop and think about what they're doing, cheering people up, and making people high-five until they can't bicker anymore. in his spare time, he writes code in rubby and has been accumulating karma since 2004 in preparation for his ascension into cat-heaven.
