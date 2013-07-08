@@ -39,3 +39,13 @@ The Shark Whisperer
 ---
 
 as a generally cylindrical meat puppet, chad has contributed to great advancements in web technologies and the rubby community such as getting people to stop and think about what they're doing, cheering people up, and making people high-five until they can't bicker anymore. in his spare time, he writes code in rubby and has been accumulating karma since 2004 in preparation for his ascension into cat-heaven.
+
+---
+
+Chad is a developer based in Berlin with 62 public repositories and 344 followers.<sup>[résumé]</sup> Chad blogs at [chadfowler.com].
+
+Chad is a trend setting Javascripter who loves pushing code. Chad has contributed to repositories in JavaScript, Scala, Java, Ruby and Python. In particular, Chad is a serious JavaScript expert.<sup>[report card]</sup>
+
+[résumé]: http://resume.github.io/?chad
+[report card]: http://osrc.dfm.io/chad
+[chadfowler.com]: http://chadfowler.com
