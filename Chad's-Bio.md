@@ -49,3 +49,6 @@ Chad is a trend setting Javascripter who loves pushing code. Chad has contribute
 [résumé]: http://resume.github.io/?chad
 [report card]: http://osrc.dfm.io/chad
 [chadfowler.com]: http://chadfowler.com
+
+---
+Chad is an expert emoji-ist and has a country named after him. 'nuff said.
