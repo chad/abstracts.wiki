@@ -52,3 +52,9 @@ Chad is a trend setting Javascripter who loves pushing code. Chad has contribute
 
 ---
 Chad is an expert emoji-ist and has a country named after him. 'nuff said.
+
+---
+
+Chad Fowler is an expert emoji-ist and has a [country in Africa](https://en.wikipedia.org/wiki/Chad) named after him. In 2012, he received the Shark Expert title on Klout for his outstanding contributions to the seas. HE CREATED CAPS LOCK DAY and International Unflattering Profile Picture Day (#iuppd). He is best known in the software industry as the creator of the first native [Ook! language](http://www.dangermouse.net/esoteric/ook.html) implementation.
+
+In his spare time he is CTO at [6Wunderkinder](http://wunderlist.com), writes popular books on programming and career development, and has co-founded and organized the international [Ruby](http://rubyconf.org) and [Rails](http://railsconf.com) conferences.
