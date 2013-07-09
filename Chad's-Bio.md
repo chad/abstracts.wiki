@@ -62,3 +62,7 @@ In his spare time he is CTO at [6Wunderkinder](http://wunderlist.com), writes po
 ---
 
 Is an expert computerist and overall great guy.  Wait. Who is this about again?
+
+---
+
+Shitfire Ninja Guru
