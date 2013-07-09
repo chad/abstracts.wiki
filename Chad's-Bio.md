@@ -66,3 +66,7 @@ Is an expert computerist and overall great guy.  Wait. Who is this about again?
 ---
 
 Shitfire Ninja Guru
+
+---
+
+Accomplished keynote speaker with a positive attitude about life. Among his contributions to the computing world it is worth mentioning an Ook! interpreter in Ruby.
