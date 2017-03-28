@@ -70,3 +70,11 @@ Shitfire Ninja Guru
 ---
 
 Accomplished keynote speaker with a positive attitude about life. Among his contributions to the computing world it is worth mentioning an Ook! interpreter in Ruby.
+
+---
+
+Chad Fowler
+Divisional CTO, Microsoft
+Venture Partner, BlueYard Capital
+
+Chad Fowler is a CTO, speaker, author, investor, and musician.  He has lived and worked all over the world, advising teams and companies, developing software, learning, and teaching. Following the acquisition of <a href="http://wunderlist.com>Wunderlist</a>, he is currently a divisional CTO with Microsoft as well as a Venture Partner with Berlin's <a href="http://blueyard.com>BlueYard Capital</a>. 
